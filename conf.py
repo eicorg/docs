@@ -53,7 +53,7 @@ master_doc = 'index'
 
 # General information about the project.
 project = u'EIC Controls'
-copyright = u'2024, Latif Kabir'
+copyright = u'2026, EIC'
 author = u'Latif Kabir'
 
 # The version info for the project you're documenting, acts as replacement for
