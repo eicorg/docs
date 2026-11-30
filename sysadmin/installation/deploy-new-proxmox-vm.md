@@ -30,9 +30,20 @@ Confirm that the requested FQDN resolves in DNS before proceeding.
 - Log in to the deployment host:
 
   ```bash
-  ssh eicuser@alarmdemo.eic.bnl.gov
+  ssh eicuser@alarmdemo.eic.bnl.gov 
+  ```
+
+- Select the deployment directory for the target environment:
+
+  **Production Proxmox cluster (`prox01.eic.bnl.gov`):**
+  ```bash
   cd /home/eicuser/zaiwen/proxmox-terraform-examples
   ```
+
+  **Old Standalone Proxmox (`containers01.c-ad.bnl.gov`):**
+  ```bash
+  cd /home/eicuser/zaiwen/proxmox-terraform-examples-container01
+  ```  
 
 - Run the helper script:
 
@@ -59,9 +70,10 @@ Confirm that the requested FQDN resolves in DNS before proceeding.
   ✅ eicxxx.eic.bnl.gov deployment is complete.
   ```
 
-- Confirm that the VM appears in the production Proxmox cluster:
+- Confirm that the VM appears in the selected Proxmox environment:
 
-  [https://prox01.eic.bnl.gov:8006](https://prox01.eic.bnl.gov:8006)
+  - **Production cluster:** [https://prox01.eic.bnl.gov:8006](https://prox01.eic.bnl.gov:8006)
+  - **Old Standalone Proxmox:** [https://containers01.c-ad.bnl.gov:8006](https://containers01.c-ad.bnl.gov:8006)
 
   Select the **BNL LDAP realm (`bnl-ldap`)** and log in with your BNL credentials.
 
