@@ -22,6 +22,9 @@ Before deployment, request the VM hostname and IP address through the [ITD IP/DN
 
 Confirm that the requested FQDN resolves in DNS before proceeding.
 
+- Sub-Domain: `eic.bnl.gov`
+- Subnet Number: `130.199.96.0`
+
 ## 2. Deploy the VM
 
 - Log in to the deployment host:
