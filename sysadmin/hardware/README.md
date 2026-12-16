@@ -51,7 +51,7 @@ The underlying storage setup backing datastore01 is unknown. There isn't any inf
 
 Note to self: When (if) the machine is ever rebooted, check and note raid setup via bios.
 
-## Old 1-Node Proxmox Test Cluster / FPGA Development
+## Old Standalone Proxmox (mostly used for FPGA Development)
 
 - OS: Proxmox version Virtual Environment 7.4-3
 - IP: 130.199.96.153
