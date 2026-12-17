@@ -15,6 +15,7 @@ EIC Controls needs to track software changes, infrastructure readiness, design r
 | Asana | Assign and schedule work across software, hardware, and infrastructure groups. |
 | monday.com | Build visual dashboards from team boards and automate updates. This comparison uses monday dev. |
 | Notion | Keep decisions, meeting notes, action items, and GitHub activity together. |
+| AppFlowy | Combine project boards, documents, and AI in a cloud or self-hosted workspace. |
 | OpenProject | Manage engineering work packages and Gantt schedules on BNL infrastructure or in the cloud. |
 
 This assessment uses vendor documentation. Setup time, ease of use, and ongoing reporting effort still require hands-on testing. The proposed shortlist assumes GitHub integration, schedule visibility, and self-hosting are the main differentiators.
@@ -38,6 +39,8 @@ US dollars, using annual billing where available. The monthly equivalent for Jir
 | monday dev | Pro | $20.00 | $12,000 |
 | Notion | Plus | $10.00 | $6,000 |
 | Notion | Business | $20.00 | $12,000 |
+| [AppFlowy](https://appflowy.com/pricing) | Cloud Pro | $12.00 | $7,200 |
+| AppFlowy | Self-hosted free tier | $0 | $0 |
 | OpenProject | Community, self-hosted | $0 | $0 |
 | OpenProject | Enterprise Basic, cloud | $7.25 | $4,350 |
 | OpenProject | Enterprise Basic, self-hosted | $7.25 | $4,350 |
@@ -55,6 +58,8 @@ Each row uses a plan selected for a specific EIC requirement. The scenarios assu
 | Asana Advanced | $7,497 | $14,994 | $29,988 | Portfolios and workload management |
 | monday dev Pro | $6,000 | $12,000 | $24,000 | Task dependencies and dashboards spanning up to 20 boards |
 | Notion Business | $6,000 | $12,000 | $24,000 | Managed GitHub database synchronization |
+| AppFlowy Cloud Pro | $3,600 | $7,200 | $14,400 | Team workspace with unlimited charts and paid member seats. |
+| AppFlowy self-hosted free tier | $0 | $0 | $0 | No software license fee; hosting and operations are additional. Confirm member limits and support. |
 | OpenProject Enterprise Basic | $2,175 | $4,350 | $8,700 | Commercial support for cloud or on-premises deployment |
 | OpenProject Community | $0 | $0 | $0 | Self-hosted software with no per-user license fee |
 
@@ -67,6 +72,7 @@ Confirm seat bundles, guest and viewer eligibility, identity-management requirem
 | GitHub | Yes | GitHub Enterprise Server requires a commercial license. Verify server-version support for the selected Projects and AI features. |
 | Jira | Yes | Atlassian plans to end Jira Data Center support on March 28, 2029. This limits its suitability for a new long-term installation. |
 | Asana, monday.com, Notion | Yes | No customer-managed server edition identified. |
+| AppFlowy | Yes | The [self-hosted distribution](https://appflowy.com/docs/Local-Host-Deployment) includes a free tier. Confirm member limits, support, and pricing for 50 people before budgeting. |
 | OpenProject | Yes | Community is free to install. Enterprise on-premises adds commercial support and plan-specific features. |
 
 For a 50-user OpenProject deployment, Community saves **$4,350 per year in license fees** against the Basic cloud estimate. Compare that amount with the incremental cost of hosting, upgrades, monitoring, backups, recovery testing, and staff support. At the listed Basic rates, cloud and self-hosted subscriptions cost the same before local operating expenses.
@@ -86,6 +92,7 @@ Use a common **work package or WBS identifier** for management reporting. Keep s
 | Asana | Organize projects into sections and split tasks into subtasks. A task can belong to several projects. | Use tags for related topics and shared custom fields for reporting. Check that subtasks appear in the intended project views. |
 | monday dev | Organize a board into groups, items, and subitems. Group views by a selected column. | Use tags, status, and dropdown columns. Standardize column definitions across boards used in one dashboard. |
 | Notion | Create a task database with sub-items and relate it to a projects database. Group views by project, owner, or status. | Use select or multi-select properties for categories and relations for shared records such as subsystems. |
+| AppFlowy | Group task records by status on a board and keep project notes alongside the database. | Use select fields for categories and a shared work-package ID. Test whether parent tasks show progress across groups. |
 | OpenProject | Create work packages and organize them into parent-child hierarchies. Use types to distinguish tasks, milestones, and deliverables. | Configure categories, types, and custom fields. Save filtered work-package views for each team. |
 
 [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects) · [Jira Plans](https://support.atlassian.com/jira-software-cloud/docs/what-is-advanced-roadmaps/) · [Asana](https://help.asana.com/s/article/managing-tasks-and-dependencies-with-timeline) · [monday.com](https://support.monday.com/hc/en-us/articles/360007402599-Dependencies-on-monday-com) · [Notion](https://www.notion.com/help/guides/getting-started-with-projects-and-tasks) · [OpenProject](https://www.openproject.org/docs/user-guide/work-packages/)
@@ -101,6 +108,7 @@ The key scheduling test is what happens when a predecessor slips. A manager shou
 | [Asana](https://help.asana.com/s/article/managing-tasks-and-dependencies-with-timeline) | Connect tasks in a timeline or select blocking and dependent tasks. | Configure how dates shift and whether to preserve the gap between tasks. |
 | [monday dev Pro](https://support.monday.com/hc/en-us/articles/360007402599-Dependencies-on-monday-com) | Add a dependency column and connect it to a date or timeline column. | Choose a dependency mode to control how linked dates move. Test links across the boards used by different groups. |
 | [Notion](https://www.notion.com/help/tasks-and-dependencies) | Enable dependencies in a database and link predecessor and successor tasks. | Shift dates only when they overlap, preserve gaps, or leave dates under manual control. |
+| [AppFlowy](https://appflowy.com/pricing) | The vendor lists a timeline with dependencies. | Check which editions support linked dates and whether a predecessor delay shifts successor dates automatically. |
 | [OpenProject](https://www.openproject.org/docs/user-guide/gantt-chart/scheduling/) | Link work packages as predecessors and successors in the Gantt chart. | Automatic scheduling calculates dates from related work. Parent dates can span child tasks. Manual mode preserves direct control. |
 
 ## 4. Dashboards and reporting
@@ -112,6 +120,7 @@ The key scheduling test is what happens when a predecessor slips. A manager shou
 | [Asana](https://asana.com/pricing) | Build project charts from task fields. Use portfolios for a cross-project view. | Budget for Advanced if portfolio reporting is required. |
 | [monday dev](https://support.monday.com/hc/en-us/articles/360002187819-The-Dashboards) | Select boards and arrange widgets using a visual editor. | Standard combines up to five boards per dashboard and Pro up to 20. |
 | [Notion](https://www.notion.com/help/dashboards) | Arrange database charts and filtered views alongside decisions and meeting notes. | Agree on shared database fields before building team-specific views. |
+| [AppFlowy](https://appflowy.com/pricing) | Create charts from task data and arrange them with project notes. | Pro includes unlimited charts. Test whether one view can aggregate multiple team databases. |
 | [OpenProject](https://www.openproject.org/docs/user-guide/projects/project-home/project-widgets/) | Add widgets and filtered work-package tables to the project dashboard. | Check which widgets are available in the edition being evaluated. |
 
 Test three views of the same underlying tasks.
@@ -133,6 +142,7 @@ EIC Controls uses Git and GitHub across internal repositories and collaborations
 | [Asana](https://help.asana.com/s/article/github-and-asana-integration?language=en-US) | Attach a GitHub pull request to an Asana task and synchronize pull request status. | Managers see code review progress. The Asana task carries the delivery commitment. |
 | [monday dev](https://support.monday.com/hc/en-us/articles/4413247738770-The-GitHub-Integration) | Use integration templates and item IDs to connect board items to issues and pull requests. | Configure which events update the board and check monthly integration limits. |
 | [Notion Business](https://www.notion.com/help/github) | Import GitHub issues and pull requests into a managed database. Synced properties are read-only. | Developers update GitHub. Managers can add local planning context alongside the synced data. |
+| [AppFlowy](https://appflowy.com/) | The vendor lists GitHub among its integrations. Issue and pull request synchronization remains unverified. | Link an external issue and test whether closing it updates the task without manual entry. |
 | [OpenProject](https://www.openproject.org/docs/system-admin-guide/integrations/github-integration/) | Reference work packages in pull requests and use branch and pull request links. | Track engineering acceptance separately from code review. Confirm repository integration permissions. |
 
 Include one external repository where EIC has contributor access only. Record whether the integration requires installation by an administrator, whether status updates flow automatically, and which fields engineers must enter twice.
@@ -146,13 +156,14 @@ Include one external repository where EIC has contributor access only. Record wh
 | [Asana AI](https://help.asana.com/s/article/smart-status) | Draft status updates and identify roadblocks or open questions. | Prepare a weekly task-manager summary. |
 | [monday AI](https://monday.com/dev/pricing) | Use AI-assisted workflows and board automation subject to plan allowances. | Classify incoming requests by subsystem for review. |
 | [Notion AI](https://www.notion.com/pricing) | Summarize meeting content and work with database information. | Extract action items from meeting notes and link them to decisions. |
+| [AppFlowy](https://appflowy.com/) | Supports self-hosted language and embedding models for AI search and writing. | Search internal review notes for unresolved actions and verify the source passages. |
 | [OpenProject](https://www.openproject.org/docs/system-admin-guide/ai/) | Connect external assistants through a Model Context Protocol (MCP) server to search and create work packages. | Query overdue deliverables from an approved assistant. |
 
 For a common test, ask each tool to draft a weekly report listing completed work, blockers, and milestones at risk within 60 days. Check each claim against the source tasks. Record missing items, correction time, permissions required, and additional AI charges.
 
 ## 7. Email notifications
 
-All six tools support email notifications. Check whether owners can receive assignment, deadline, and blocker alerts plus a weekly digest without subscribing to every update. Record which alerts require automation and whether users can control frequency. [GitHub](https://docs.github.com/en/subscriptions-and-notifications) · [monday.com](https://support.monday.com/hc/en-us/articles/115005319529-Email-notifications) · [OpenProject](https://www.openproject.org/docs/user-guide/account-settings/notification-and-email/)
+The original six tools support email notifications. AppFlowy documents [email alerts for mentions](https://appflowy.com/blog/appflowy-updates-web-real-time-editing-mentions-gpt-5-and-more). Verify assignment and deadline emails in the selected edition. Check whether owners can receive assignment, deadline, and blocker alerts plus a weekly digest without subscribing to every update. Record which alerts require automation and whether users can control frequency. [GitHub](https://docs.github.com/en/subscriptions-and-notifications) · [monday.com](https://support.monday.com/hc/en-us/articles/115005319529-Email-notifications) · [OpenProject](https://www.openproject.org/docs/user-guide/account-settings/notification-and-email/)
 
 ## 8. Primavera P6 integration
 
@@ -160,42 +171,14 @@ Store the Work Breakdown Structure (WBS) code and P6 activity ID on relevant del
 
 ## 9. Summary and proposed demonstration
 
-| Tool | Main advantage | Question to resolve before adoption |
-|---|---|---|
-| GitHub Projects | Existing development issues can drive reporting with little duplicate entry. | Can managers see the complete schedule and maintain dependent dates with acceptable effort? |
-| Jira | Cross-team planning and traceability from work items to code changes | Does scheduling save enough staff time to justify the subscription and administration? |
-| Asana | Shared task lists and timelines for mixed technical teams | How often must staff reconcile Asana tasks and GitHub issues? |
-| monday dev | Visual dashboards and configurable board automation | Will the number of boards and monthly integration events fit the plan? |
-| Notion | Documentation, meeting decisions, and GitHub information in one workspace | Who maintains local planning fields alongside read-only GitHub data? |
-| OpenProject | Self-hosted scheduling with a free Community edition | Can BNL support the installation, and which features need a paid edition? |
+The options span a spectrum from using engineering work already tracked in GitHub to adopting dedicated cross-team scheduling or a self-hosted workspace. No single product is clearly best without validating integration, schedule management, and operating effort against EIC’s needs.
 
-### Common test — ChannelFinder deployment
-
-Use the same sample data in each demonstration. The group assignments below are illustrative.
-
-| ID | Task | Predecessors | Responsible group |
-|---|---|---|---|
-| 1 | Finalize naming conventions | — | Controls Architecture |
-| 2 | Provision virtual machines | — | Infrastructure |
-| 3 | Establish network connectivity | 2 | Networking |
-| 4 | Deploy Elasticsearch | 2, 3 | Infrastructure |
-| 5 | Deploy ChannelFinder | 4 | Applications |
-| 6 | Implement naming validation | 1 | Applications |
-| 7 | Deploy RecCeiver | 5 | Applications |
-| 8 | Configure IOC integration | 7 | IOC Development |
-| 9 | Run integration tests | 6, 8 | Controls |
-| 10 | Accept the deployment | 9 | Task manager |
-
-Move virtual-machine availability back two weeks. Ask the task manager to trace the impact through deployment, integration testing, and acceptance. Check whether the independent naming-validation work keeps its original dates. Then link a pull request, mark the code change complete, and confirm that deployment acceptance still requires a separate decision.
-
-### Evidence to collect
-
-| Measure | What to record |
+| Option | High-level conclusion |
 |---|---|
-| Setup effort | Minutes to create the hierarchy, dependencies, and three dashboard views. Count steps requiring administrator access. |
-| Schedule impact | Which affected tasks the tool identifies, which dates move automatically, and how many manual edits remain. |
-| Reporting effort | Minutes to prepare a second weekly update and the number of status changes entered twice. |
-| Visibility and email | Missing items under a manager’s normal account, alerts received by affected owners, and unnecessary notifications. |
-| Annual operating cost | Incremental licenses, AI usage, infrastructure, support, and estimated staff hours for administration. |
-
-Select the tool that gives task managers a complete view of ownership and schedule impact with the lowest sustainable reporting effort and operating cost. Use the demonstration results to document any trade-offs before committing to a rollout.
+| GitHub Projects | Best fit when minimizing duplicate entry and building management views from existing GitHub issues are the priorities. |
+| Jira Premium | Strongest dedicated option for cross-team planning, dependency management, and schedule coordination, with subscription and administration costs. |
+| Asana | A general-purpose choice for coordinating work across technical and non-technical teams; GitHub work may need linking or reconciliation. |
+| monday dev | A configurable, visual task-management option with dashboards and automation; costs and integration limits depend on plan usage. |
+| Notion | Suits teams that want project tracking alongside documentation and decisions; synced GitHub information may need separate planning fields. |
+| AppFlowy | Combines project tracking, documents, and AI, with cloud and self-hosted options; verify scheduling behavior, GitHub synchronization, and self-hosting requirements. |
+| OpenProject | A dedicated scheduling option with a free self-hosted Community edition; assess internal hosting and support capacity. |
